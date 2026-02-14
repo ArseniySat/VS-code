@@ -1,0 +1,14 @@
+{
+  "name": "temp_project",
+  "version": "1.0.0",
+  "description": "My descripsion goes Home",
+  "main": "temp.js",
+  "scripts": {
+    "test": "node temp"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^5.6.2"
+  }
+}
